@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #EFECE9;
+      color: #050505;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #610C27;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo-parent img {
+      border-radius: 50%;
+    }
+
+    .navbar-links {
+      width: 70%;
+      display: flex;
+      justify-content: space-evenly;
+    }
+
+    .navbar-links a {
+      color: #E3C1B4;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: 0.3s ease;
+    }
+
+    .navbar-links a:hover {
+      color: #DDD9CE;
+    }
+
+    .lets-talk {
+      background-color: #E3C1B4;
+      color: #610C27;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .lets-talk:hover {
+      background-color: #EFECE9;
+      color: #610C27;
+      border: 1px solid #610C27;
+    }
+
+    /* Hero Section */
+    .web-developer-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5% 8%;
+      background-color: #DDD9CE;
+      border-radius: 0 0 30px 30px;
+    }
+
+    .web-developer {
+      width: 45%;
+    }
+
+    .web-developer h1 {
+      font-size: 2.5rem;
+      color: #610C27;
+    }
+
+    .web-developer p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #050505;
+      text-align: justify;
+    }
+
+    .web-developer-links a {
+      background-color: #610C27;
+      color: #EFECE9;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 25px;
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+
+    .web-developer-links a:hover {
+      background-color: #E3C1B4;
+      color: #050505;
+    }
+
+    .my-profile {
+      width: 40%;
+    }
+
+    /* About Section */
+    .about-me-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5% 8%;
+      background-color: #EFECE9;
+    }
+
+    .about-left {
+      position: relative;
+      width: 50%;
+    }
+
+    .about-my-profile {
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .project-count {
+      position: absolute;
+      bottom: 0;
+      right: 10%;
+      background-color: #E3C1B4;
+      padding: 15px 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .project-count h2 {
+      color: #610C27;
+      margin: 0;
+    }
+
+    .project-count p {
+      color: #050505;
+      margin: 5px 0 0 0;
+      font-weight: 500;
+    }
+
+    .about-me {
+      width: 45%;
+    }
+
+    .about-me h3 {
+      color: #AC9C8D;
+      margin-bottom: 5px;
+    }
+
+    .about-me h2 {
+      color: #610C27;
+      margin-top: 0;
+    }
+
+    .about-me p {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: #050505;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo-parent">
+      <img src="./WhatsApp Image 2025-08-09 at 7.06.38 PM.jpeg" width="50px" height="50px" alt="Logo">
+    </a>
+    <div class="navbar-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Skills</a>
+      <a href="#">Work</a>
+      <a href="#">Pricing</a>
+      <a href="#">Testimonials</a>
+    </div>
+    <a href="#" class="lets-talk">Let's Talk</a>
+  </nav>
+
+  <div class="web-developer-container">
+    <div class="web-developer">
+      <h1>Hey! I am a Web Developer</h1>
+      <p>
+        I design and build digital experiences that are elegant, modern, and meaningful. My focus is on clean design,
+        thoughtful interactions, and smooth user experience.
+      </p>
+      <div class="web-developer-links">
+        <a href="#">LEARN MORE</a>
+        <a href="#">HIRE ME</a>
+      </div>
+    </div>
+    <img class="my-profile"
+      src="https://live.designtocodes.com/OnePage/NextGenAppsPro/assets/images/Hero_right_img.png" alt="">
+  </div>
+
+  <div class="about-me-container">
+    <div class="about-left">
+      <img class="about-my-profile"
+        src="https://live.designtocodes.com/OnePage/NextGenAppsPro/assets/images/about_left_img.png" alt="">
+      <div class="project-count">
+        <h2>Web Designer</h2>
+        <p>180+ Projects Completed</p>
+      </div>
+    </div>
+
+    <div class="about-me">
+      <h3>About Me</h3>
+      <h2>I am a Passionate Web Designer</h2>
+      <p>
+        With over 7 years of experience, I bring creativity and precision to every project. My approach blends modern
+        design with functional execution, ensuring your brand looks great and performs even better.
+      </p>
+
+      <h2>Smart Work</h2>
+      <p>
+        Part of a team that built enterprise-level front-end applications using modern frameworks — focused on
+        efficiency, quality, and collaboration.
+      </p>
+
+      <h2>Modern Approach</h2>
+      <p>
+        I love working with evolving technologies and crafting designs that not only attract users but retain them with
+        seamless usability and beauty.
+      </p>
+    </div>
+  </div>
+
+</body>
+
+</html>
